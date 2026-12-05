@@ -6,6 +6,25 @@
 <title>Dana Nicole Lizarraga · Neurotech & Rehabilitation Engineering</title>
 <meta name="description" content="Biomedical engineer building rehabilitation technology that reaches clinical practice: EMG-controlled exoskeletons, VR-EEG neurotechnology and medtech growth.">
 <meta name="theme-color" content="#F6F4EF">
+<link rel="canonical" href="https://dananicolelizarraga.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dana Nicole Lizarraga · Neurotech & Rehabilitation Engineering">
+<meta property="og:description" content="Biomedical engineer building rehabilitation technology that reaches clinical practice.">
+<meta property="og:url" content="https://dananicolelizarraga.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Dana Nicole Lizarraga Pacheco",
+  "alternateName": "Dana Nicole Lizarraga",
+  "url": "https://dananicolelizarraga.github.io/",
+  "jobTitle": "Biomedical Engineer",
+  "description": "Biomedical engineer specialized in bionic systems, working on rehabilitation technology, EMG-controlled exoskeletons and VR-EEG neurotechnology.",
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Tecnológico Nacional de México campus Hermosillo"},
+  "knowsAbout": ["Biomedical engineering", "Neurotechnology", "Rehabilitation robotics", "Electromyography", "Electroencephalography", "Exoskeletons", "Medical devices"],
+  "sameAs": []
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -68,6 +87,43 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .signal-card .lbl b{color:var(--cyan);font-weight:500}
 .signal-card .state{position:absolute;right:22px;top:18px;font-family:'JetBrains Mono';font-size:12px;color:#fff;background:rgba(255,255,255,.08);padding:6px 12px;border-radius:999px;z-index:2}
 @media(max-width:900px){.hero-row{grid-template-columns:1fr}.hero-btns{justify-content:flex-start}}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero-grid h1{font-size:clamp(36px,4.8vw,68px);line-height:1.08;margin-bottom:34px}
+.hero-photo{aspect-ratio:4/5;border-radius:28px;overflow:hidden;position:relative;box-shadow:0 30px 60px -30px rgba(11,27,46,.45)}
+.intro-box{margin-top:60px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:40px 44px;font-size:clamp(18px,1.6vw,21px);line-height:1.75;color:var(--ink-2)}
+.intro-box b{color:var(--blue);font-weight:700}
+.intro-box p+p{margin-top:16px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-photo{max-width:380px}.intro-box{padding:28px}}
+/* exoskeleton demo */
+.exo{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px}
+.exo-panels{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
+.panel{background:var(--ink);border-radius:18px;position:relative;height:300px;overflow:hidden}
+.panel canvas{position:absolute;inset:0;width:100%;height:100%}
+.panel .plbl{position:absolute;top:14px;left:18px;font-family:'JetBrains Mono';font-size:11.5px;color:#8fa3c0;z-index:2}
+.panel .plbl b{color:var(--cyan);font-weight:500}
+.legend{position:absolute;bottom:12px;left:18px;font-family:'JetBrains Mono';font-size:11px;color:#8fa3c0;display:flex;gap:16px;z-index:2}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:6px}
+.controls{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;margin-top:26px}
+.controls label{font-family:'JetBrains Mono';font-size:12px;color:var(--mute);display:block;margin-bottom:8px}
+input[type=range]{width:100%;accent-color:var(--blue);height:6px}
+.hold{font-family:inherit;font-weight:700;font-size:15px;background:var(--blue);color:#fff;border:none;padding:16px 26px;border-radius:999px;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:none}
+.hold:active{background:var(--ink)}
+.status{margin-top:22px;display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px}
+.status .dot{width:12px;height:12px;border-radius:50%;background:var(--mute);transition:background .3s}
+.status.grip .dot{background:#18c27a;box-shadow:0 0 0 6px rgba(24,194,122,.18)}
+.how3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px;border-top:1px solid var(--line);padding-top:22px}
+.how3 div{font-size:14.5px;color:var(--ink-2)}
+.how3 b{display:block;font-family:'JetBrains Mono';font-size:12px;color:var(--blue);margin-bottom:4px;font-weight:500}
+@media(max-width:900px){.exo-panels,.how3{grid-template-columns:1fr}.controls{grid-template-columns:1fr}}
+/* grouped skills */
+.skillgroups{margin-top:26px;display:grid;gap:16px}
+.sg b{display:block;font-family:'JetBrains Mono';font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:8px;font-weight:500}
+.sg .skills{margin-top:0}
+.bring{list-style:none;margin:10px 0 0}
+.bring li{display:grid;grid-template-columns:44px 1fr;gap:6px;padding:16px 0;border-top:1px solid var(--line)}
+.bring li span{font-family:'JetBrains Mono';font-size:12px;color:var(--blue);padding-top:4px}
+.bring li b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
+.bring li p{margin:0;font-size:15.5px}
 
 /* ---------- MARQUEE ---------- */
 .marquee{background:var(--blue);color:#fff;padding:22px 0;overflow:hidden;transform:rotate(-1.2deg);margin:30px -20px}
@@ -264,20 +320,24 @@ footer .wrap{display:flex;justify-content:space-between;padding:26px 32px;flex-w
 <!-- HERO -->
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="eyebrow rv">Biomedical Engineer · Neurotech &amp; Rehabilitation</div>
-    <h1 class="display rv d1">Rehab tech that <span class="blue">reaches</span> <span class="out">the clinic.</span></h1>
-    <div class="hero-row">
-      <p class="rv d2">I design rehabilitation devices and neurotechnology, from an EMG-controlled hand exoskeleton to a VR-EEG system for fall-risk assessment, with the industry experience to take them to patients.</p>
-      <div class="hero-btns rv d3">
-        <a class="btn fill" href="#research">Explore my work ↘</a>
-        <!-- Put your CV next to this file as cv.pdf -->
-        <a class="btn" href="cv.pdf" target="_blank">Download CV</a>
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow rv">Biomedical Engineer · Neurotech &amp; Rehabilitation</div>
+        <h1 class="display rv d1">Engineering <span class="blue">rehabilitation technology</span> that moves from the lab to <span class="blue">the clinic</span>.</h1>
+        <div class="hero-btns rv d2" style="justify-content:flex-start">
+          <a class="btn fill" href="#research">Explore my work ↘</a>
+          <!-- Put your CV next to this file as cv.pdf -->
+          <a class="btn" href="cv.pdf" target="_blank">Download CV</a>
+        </div>
+      </div>
+      <div class="hero-photo rv d2">
+        <!-- REPLACE with <img class="photo" src="img/hero.jpg" alt="Dana Nicole Lizarraga with her hand exoskeleton"> -->
+        <div class="ph"></div><span class="ph-note">photo: you with the exoskeleton</span>
       </div>
     </div>
-    <div class="signal-card rv d3">
-      <canvas id="emg"></canvas>
-      <div class="lbl"><span>CH1 · <b>sEMG</b> flexor digitorum</span><span>1 kHz</span></div>
-      <div class="state" id="state">REST · move your cursor</div>
+    <div class="intro-box rv">
+      <p>Hi! I'm Dana Nicole, a <b>biomedical engineer</b> specialized in bionic systems. I design technology that reads the body's signals and turns them into <b>movement and clinical insight</b>.</p>
+      <p>Combining <b>hands-on engineering</b>, <b>neurotechnology research</b> and <b>industry experience</b>, I'm committed to building rehabilitation devices that actually reach patients.</p>
     </div>
   </div>
 </header>
@@ -315,21 +375,34 @@ footer .wrap{display:flex;justify-content:space-between;padding:26px 32px;flex-w
   </div>
 </section>
 
-<!-- INTERACTIVE PIPELINE -->
+<!-- INTERACTIVE EXOSKELETON DEMO -->
 <section class="demo" id="how">
   <div class="wrap">
     <div class="split">
-      <div><div class="eyebrow rv">Step by step</div><h2 class="h2 display rv d1">How a muscle <span class="blue">moves a machine.</span></h2></div>
-      <p class="sub rv d2">The control pipeline behind my hand exoskeleton. Click each stage.</p>
+      <div><div class="eyebrow rv">Try it yourself</div><h2 class="h2 display rv d1">Move my exoskeleton <span class="blue">with a muscle.</span></h2></div>
+      <p class="sub rv d2">This is the control logic behind my EMG hand exoskeleton. Drag the slider or hold the button to contract the forearm muscle and watch the device respond.</p>
     </div>
-    <div class="demo-box rv">
-      <div class="steps" id="steps"></div>
-      <div class="stage">
-        <div class="stage-top"><span class="mono" id="stagelbl">STAGE 1/5</span><button class="replay" id="replay">↻ Replay</button></div>
-        <div class="viz"><canvas id="viz"></canvas></div>
-        <h3 id="stitle"></h3>
-        <p id="stext"></p>
-        <div class="tools" id="stools"></div>
+    <div class="exo rv">
+      <div class="exo-panels">
+        <div class="panel">
+          <div class="plbl"><b>Muscle signal (EMG)</b> · forearm flexors</div>
+          <canvas id="emgc"></canvas>
+          <div class="legend"><span><i style="background:#3FD6E8"></i>raw signal</span><span><i style="background:#fff"></i>muscle effort</span><span><i style="background:#1F4FFF"></i>grip threshold</span></div>
+        </div>
+        <div class="panel">
+          <div class="plbl"><b>Exoskeleton</b> · finger flexion</div>
+          <canvas id="handc"></canvas>
+        </div>
+      </div>
+      <div class="controls">
+        <div><label for="effort">MUSCLE EFFORT</label><input type="range" id="effort" min="0" max="100" value="0"></div>
+        <button class="hold" id="hold">Hold to contract</button>
+      </div>
+      <div class="status" id="status"><span class="dot"></span><span id="stxt">Muscle at rest · the exoskeleton stays open</span></div>
+      <div class="how3">
+        <div><b>01 · READ</b>Electrodes on the forearm pick up the muscle's electrical activity.</div>
+        <div><b>02 · PROCESS</b>The noisy signal is filtered into a smooth measure of effort.</div>
+        <div><b>03 · ACT</b>When effort crosses the threshold, linear actuators close the hand.</div>
       </div>
     </div>
   </div>
@@ -430,7 +503,7 @@ footer .wrap{display:flex;justify-content:space-between;padding:26px 32px;flex-w
     <div class="lead-grid">
       <div class="lbig rv">
         <div class="bg"><div class="ph"></div></div><span class="ph-note">photo: HELA congress</span>
-        <div class="counter"><span class="count" data-to="200">0</span>+</div>
+        <div class="counter"><span class="count" data-to="200">0</span>+</div><div class="mono" style="font-size:13px;letter-spacing:.1em;color:#3FD6E8;margin-top:6px">ATTENDEES PER EDITION</div>
         <h3>HELA Biomedical Engineering Congress</h3>
         <p>Conference Coordinator, 2023–2025. Led the largest biomedical engineering congress in northwest Mexico, secured its first international keynote speaker and moderated a forum among the invited speakers.</p>
       </div>
@@ -439,27 +512,36 @@ footer .wrap{display:flex;justify-content:space-between;padding:26px 32px;flex-w
         <div class="lsm rv d2"><div class="meta">AUG – NOV 2024</div><h3>SOMIB · Mexican Society of Biomedical Engineering</h3><p>Logistics Assistant for the national biomedical engineering congress.</p></div>
       </div>
     </div>
-    <div class="awards">
-      <div class="aw rv"><b>National Success Story: Women in Science</b><span>TecNM · 2026</span></div>
-      <div class="aw rv d1"><b>Magna Cum Laude</b><span>GPA 91.88/100 · 2025</span></div>
-      <div class="aw rv d2"><b>Academic Excellence ×7</b><span>2022–2025</span></div>
-      <div class="aw rv d3"><b>Best Congress Coordinator</b><span>HELA · 2025</span></div>
-      <div class="aw rv d3"><b>Outstanding Coordinator</b><span>IEEE EMBS · 2024</span></div>
+    <div class="awards" style="grid-template-columns:repeat(4,1fr)">
+      <div class="aw rv"><b>National Success Story: Women in Science</b><span>Featured by TecNM, Mexico's national technological institute · 2026</span></div>
+      <div class="aw rv d1"><b>Academic Excellence Scholarship</b><span>Awarded 7 semesters for top grades · 2022–2025</span></div>
+      <div class="aw rv d2"><b>Best Congress Coordinator</b><span>HELA Biomedical Engineering Congress · 2025</span></div>
+      <div class="aw rv d3"><b>Outstanding Coordinator</b><span>IEEE EMBS Student Chapter · 2024</span></div>
     </div>
   </div>
 </section>
 
 <!-- ABOUT -->
 <section id="about" style="background:var(--paper-2)">
-  <div class="wrap about">
+  <div class="wrap about" style="align-items:start">
     <div class="portrait rv"><div class="ph"></div><span class="ph-note">your professional portrait (4:5)</span></div>
     <div>
       <div class="eyebrow rv">About me</div>
-      <h2 class="h2 display rv d1">Engineer first. <span class="blue">Clinic in mind.</span></h2>
-      <p class="rv d2">My interest in rehabilitation technology started in a physiotherapy clinic, maintaining the equipment patients relied on every day. Since then, I've built that kind of technology myself.</p>
-      <p class="rv d2">I hold a BSc in Biomedical Engineering with a specialization in <b>Bionic Systems</b> (Magna Cum Laude), and I'm now applying to <b>industry-oriented master's programs in neurotechnology in Europe</b>, to develop rehabilitation technology that reaches clinical practice.</p>
-      <div class="skills rv d3">
-        <span>Python · MNE</span><span>EEG / EMG</span><span>Neural networks</span><span>Unity · C#</span><span>Meta Quest 3</span><span>Lab Streaming Layer</span><span>SolidWorks</span><span>Fusion 360</span><span>3D printing</span><span>Arduino</span><span>MATLAB</span><span>Meta Ads</span><span>Spanish · English</span>
+      <h2 class="h2 display rv d1">What I bring <span class="blue">to the table.</span></h2>
+      <p class="rv d2">My interest in rehabilitation technology started in a physiotherapy clinic, maintaining the equipment patients relied on every day. Since then, I've built that kind of technology myself, from the first sketch to the working prototype.</p>
+      <ul class="bring rv d2">
+        <li><span>01</span><div><b>End-to-end device development</b><p>From concept and CAD to a working, published EMG-controlled exoskeleton: mechanism, electronics, firmware and control.</p></div></li>
+        <li><span>02</span><div><b>Biosignals, neurotech and AI</b><p>EEG and EMG acquisition and analysis in Python, neural networks for motor intent, and VR experiments synchronized with EEG.</p></div></li>
+        <li><span>03</span><div><b>Clinical understanding</b><p>Experience in the operating room and a rehabilitation clinic: I know how devices are actually used by surgeons, therapists and patients.</p></div></li>
+        <li><span>04</span><div><b>An industry and commercial view</b><p>Sales and growth for a prosthetics company: I can translate technology into value that patients and clinicians understand.</p></div></li>
+        <li><span>05</span><div><b>Leadership and communication</b><p>Led a 200+ attendee congress, secured an international keynote speaker and moderated a forum among experts. Comfortable working across countries, in English and Spanish.</p></div></li>
+      </ul>
+      <div class="skillgroups rv d3">
+        <div class="sg"><b>Programming &amp; data</b><div class="skills"><span>Python</span><span>NumPy</span><span>Matplotlib</span><span>MNE</span><span>MATLAB</span><span>C# · Unity</span><span>Arduino (C/C++)</span></div></div>
+        <div class="sg"><b>Neurotech &amp; biosignals</b><div class="skills"><span>EEG</span><span>EMG / sEMG</span><span>ECG</span><span>Neural networks</span><span>Lab Streaming Layer</span><span>Meta Quest 3 · XR Toolkit</span></div></div>
+        <div class="sg"><b>Electronics &amp; simulation</b><div class="skills"><span>Simulink</span><span>Multisim</span><span>Analog circuit design</span><span>Instrumentation amplifiers</span><span>Active filters</span></div></div>
+        <div class="sg"><b>Mechanical design</b><div class="skills"><span>SolidWorks</span><span>Fusion 360</span><span>FEA</span><span>Kinematic analysis</span><span>3D printing</span><span>Rapid prototyping</span></div></div>
+        <div class="sg"><b>Industry</b><div class="skills"><span>Meta Ads</span><span>Growth strategy</span><span>Clinical sales support</span><span>Spanish · English</span></div></div>
       </div>
     </div>
   </div>
@@ -507,25 +589,6 @@ addEventListener("scroll",()=>{document.getElementById("nav").classList.toggle("
 /* ---------- MARQUEE ---------- */
 const tr=document.getElementById("track");tr.innerHTML+=tr.innerHTML;
 
-/* ---------- HERO EMG ---------- */
-const c=document.getElementById("emg"),x=c.getContext("2d");let W,H,buf=[],act=0;
-function rs(){W=c.width=c.offsetWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio;buf=new Array(Math.ceil(W/3)).fill(0)}
-rs();addEventListener("resize",rs);
-document.querySelector(".hero").addEventListener("mousemove",()=>act=Math.min(1,act+.08));
-document.querySelector(".signal-card").addEventListener("touchmove",()=>act=Math.min(1,act+.15),{passive:true});
-function emg(){x.clearRect(0,0,W,H);
-  for(let k=0;k<4;k++){buf.shift();buf.push((Math.random()-.5)*(.06+act*.9))}
-  x.strokeStyle="rgba(255,255,255,.06)";x.lineWidth=1;
-  for(let gy=1;gy<4;gy++){x.beginPath();x.moveTo(0,H*gy/4);x.lineTo(W,H*gy/4);x.stroke()}
-  x.beginPath();x.lineWidth=1.6*devicePixelRatio;x.strokeStyle="#3FD6E8";
-  buf.forEach((v,i)=>{const y=H*.58+v*H*.8;i?x.lineTo(i*3,y):x.moveTo(0,y)});x.stroke();
-  /* envelope */
-  x.beginPath();x.lineWidth=2*devicePixelRatio;x.strokeStyle="rgba(31,79,255,.9)";
-  let env=0;buf.forEach((v,i)=>{env=env*.93+Math.abs(v)*.07;const y=H*.58-env*H*3.2;i?x.lineTo(i*3,y):x.moveTo(0,y)});x.stroke();
-  document.getElementById("state").textContent=act>.35?"CONTRACTION · grip ✓":"REST · move your cursor";
-  act*=.965;if(!RM)requestAnimationFrame(emg)}
-emg();
-
 /* ---------- MANIFESTO word highlight ---------- */
 const mani=document.getElementById("mani");
 (function split(){const walk=n=>{[...n.childNodes].forEach(ch=>{if(ch.nodeType===3){const f=document.createDocumentFragment();
@@ -542,53 +605,49 @@ document.querySelectorAll("section .rv,.marquee .rv").forEach(el=>io.observe(el)
 function cu(el){if(el.dataset.d)return;el.dataset.d=1;const to=+el.dataset.to,s=performance.now();
   (function f(n){const p=Math.min(1,(n-s)/1500);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)}
 
-/* ---------- PIPELINE DEMO ---------- */
-const S=[
- {t:"Muscle activation",s:"The intent to move",d:"When the patient tries to close their hand, motor units in the forearm fire. Even with weak movement, that electrical activity is still there to read.",tools:["Physiology","Motor units"]},
- {t:"Signal acquisition",s:"Surface EMG electrodes",d:"Surface electrodes capture microvolt-level signals. An analog front-end amplifies and filters them so the useful information survives the noise.",tools:["sEMG","Instrumentation amps","Arduino"]},
- {t:"Processing",s:"Filter, rectify, envelope",d:"Python filters the raw signal, rectifies it and extracts an envelope: a clean measure of how strongly the muscle is contracting.",tools:["Python","NumPy","Signal processing"]},
- {t:"Intent detection",s:"Rest or grip?",d:"The envelope is compared against calibrated thresholds, or classified with a neural network, to decide what the user wants to do.",tools:["Thresholding","Neural networks"]},
- {t:"Actuation",s:"The hand moves",d:"Linear actuators drive the exoskeleton through a therapeutic flexion or extension routine, closing the loop between intent and movement.",tools:["Linear actuators","3D-printed mechanism","Rehab protocol"]}
-];
-const stepsEl=document.getElementById("steps");let cur=0,vt=0;
-S.forEach((s,i)=>{const b=document.createElement("button");b.className="step";b.innerHTML=`<span class="i">0${i+1}</span><span><b>${s.t}</b><small>${s.s}</small></span>`;b.onclick=()=>go(i);stepsEl.appendChild(b)});
-function go(i){cur=i;vt=0;[...stepsEl.children].forEach((b,k)=>b.classList.toggle("on",k===i));
-  document.getElementById("stagelbl").textContent=`STAGE ${i+1}/5`;
-  document.getElementById("stitle").textContent=S[i].t;document.getElementById("stext").textContent=S[i].d;
-  document.getElementById("stools").innerHTML=S[i].tools.map(t=>`<span>${t}</span>`).join("")}
-document.getElementById("replay").onclick=()=>go(cur);
-let auto=setInterval(()=>go((cur+1)%5),6000);
-stepsEl.addEventListener("click",()=>clearInterval(auto));
-go(0);
-const v=document.getElementById("viz"),g=v.getContext("2d");let VW,VH,raw=[];
-function vrs(){VW=v.width=v.offsetWidth*devicePixelRatio;VH=v.height=v.offsetHeight*devicePixelRatio}vrs();addEventListener("resize",vrs);
-function burst(p){return (p%1>.35&&p%1<.65)?1:.08}
-function viz(){g.clearRect(0,0,VW,VH);vt+=.012;const d=devicePixelRatio;g.lineWidth=1.6*d;
-  const N=220,mid=VH*.5;
-  if(cur===0){ /* muscle fibres firing */
-    for(let r=0;r<6;r++){const y=VH*(.2+r*.12);g.strokeStyle="rgba(255,255,255,.12)";g.beginPath();g.moveTo(VW*.08,y);g.lineTo(VW*.92,y);g.stroke();
-      const px=VW*(.08+((vt*.6+r*.17)%1)*.84);g.fillStyle="#3FD6E8";g.beginPath();g.arc(px,y,5*d,0,7);g.fill();
-      g.fillStyle="rgba(63,214,232,.25)";g.beginPath();g.arc(px,y,12*d,0,7);g.fill()}
-  } else if(cur===1){ /* raw noisy */
-    g.strokeStyle="#3FD6E8";g.beginPath();for(let i=0;i<N;i++){const p=i/N+vt;const a=burst(p);const y=mid+(Math.random()-.5)*VH*.7*a+(Math.random()-.5)*VH*.08;i?g.lineTo(i/N*VW,y):g.moveTo(0,y)}g.stroke();
-  } else if(cur===2){ /* rectified + envelope */
-    g.strokeStyle="rgba(63,214,232,.5)";g.beginPath();for(let i=0;i<N;i++){const p=i/N+vt;const y=VH*.85-Math.random()*VH*.6*burst(p);i?g.lineTo(i/N*VW,y):g.moveTo(0,y)}g.stroke();
-    g.strokeStyle="#fff";g.lineWidth=3*d;g.beginPath();for(let i=0;i<N;i++){const p=(i/N+vt)%1;const e=.08+.92*Math.exp(-Math.pow((p-.5)/.12,2));const y=VH*.85-e*VH*.45;i?g.lineTo(i/N*VW,y):g.moveTo(0,y)}g.stroke();
-  } else if(cur===3){ /* threshold classification */
-    const th=VH*.52;g.setLineDash([8*d,8*d]);g.strokeStyle="#1F4FFF";g.beginPath();g.moveTo(0,th);g.lineTo(VW,th);g.stroke();g.setLineDash([]);
-    let grip=false;g.strokeStyle="#fff";g.lineWidth=3*d;g.beginPath();for(let i=0;i<N;i++){const p=(i/N+vt)%1;const e=.08+.92*Math.exp(-Math.pow((p-.5)/.12,2));const y=VH*.85-e*VH*.55;if(i===N-1)grip=y<th;i?g.lineTo(i/N*VW,y):g.moveTo(0,y)}g.stroke();
-    g.font=`${13*d}px JetBrains Mono`;g.fillStyle=grip?"#3FD6E8":"#8fa3c0";g.fillText(grip?"● GRIP DETECTED":"○ REST",18*d,28*d);
-  } else { /* actuated finger */
-    const ang=(Math.sin(vt*2.2)*.5+.5)*1.1;const bx=VW*.35,by=VH*.62;
-    g.fillStyle="rgba(255,255,255,.08)";g.fillRect(bx-VW*.2,by-10*d,VW*.2,20*d);
-    let px=bx,py=by,a=0;const seg=[VW*.13,VW*.1,VW*.08];
-    seg.forEach((L,k)=>{a+=ang*(k?0.9:0.6);const nx=px+Math.cos(a)*L,ny=py+Math.sin(a)*L;
-      g.strokeStyle=k%2?"#3FD6E8":"#fff";g.lineWidth=14*d;g.lineCap="round";g.beginPath();g.moveTo(px,py);g.lineTo(nx,ny);g.stroke();
-      g.fillStyle="#1F4FFF";g.beginPath();g.arc(px,py,7*d,0,7);g.fill();px=nx;py=ny});
-    g.font=`${13*d}px JetBrains Mono`;g.fillStyle="#8fa3c0";g.fillText(`FLEXION ${Math.round(ang/1.1*100)}%`,18*d,28*d);
-  }
-  if(!RM)requestAnimationFrame(viz)}
-viz();
+/* ---------- EXOSKELETON DEMO ---------- */
+(function(){
+  const ec=document.getElementById("emgc"),eg=ec.getContext("2d"),hc=document.getElementById("handc"),hg=hc.getContext("2d");
+  const slider=document.getElementById("effort"),hold=document.getElementById("hold"),st=document.getElementById("status"),stx=document.getElementById("stxt");
+  let target=0,eff=0,holding=false,flex=0,raw=[],env=[];const TH=.35,N=260;
+  for(let i=0;i<N;i++){raw.push(0);env.push(0)}
+  function fit(c){c.width=c.offsetWidth*devicePixelRatio;c.height=c.offsetHeight*devicePixelRatio}
+  function rs(){fit(ec);fit(hc)}rs();addEventListener("resize",rs);
+  slider.oninput=()=>{target=slider.value/100};
+  const on=e=>{e.preventDefault();holding=true},off=()=>{if(holding){holding=false;target=0;slider.value=0}};
+  hold.addEventListener("pointerdown",on);addEventListener("pointerup",off);hold.addEventListener("pointerleave",off);
+  function tick(){
+    if(holding){target=Math.min(1,target+.02);slider.value=Math.round(target*100)}
+    eff+=(target-eff)*.08;
+    for(let k=0;k<3;k++){raw.shift();env.shift();
+      const r=(Math.random()-.5)*2*(.04+eff*.9);raw.push(r);
+      const e=env[env.length-1]*.9+Math.abs(r)*.1*1.9;env.push(e)}
+    const grip=env[N-1]>TH;
+    flex+=((grip?Math.min(1,(env[N-1]-TH)/(.6-TH)*.6+.4):0)-flex)*.1;
+    st.classList.toggle("grip",grip);
+    stx.textContent=grip?`Effort above threshold · the exoskeleton closes the hand (${Math.round(flex*100)}%)`:"Muscle at rest · the exoskeleton stays open";
+    drawEMG();drawHand();requestAnimationFrame(tick)}
+  function drawEMG(){const W=ec.width,H=ec.height,d=devicePixelRatio,mid=H*.55;eg.clearRect(0,0,W,H);
+    eg.strokeStyle="rgba(255,255,255,.06)";eg.lineWidth=1;for(let i=1;i<5;i++){eg.beginPath();eg.moveTo(0,H*i/5);eg.lineTo(W,H*i/5);eg.stroke()}
+    eg.strokeStyle="#3FD6E8";eg.lineWidth=1.3*d;eg.beginPath();raw.forEach((v,i)=>{const x=i/(N-1)*W,y=mid+v*H*.32;i?eg.lineTo(x,y):eg.moveTo(x,y)});eg.stroke();
+    const ty=mid-TH*H*.45;eg.setLineDash([7*d,6*d]);eg.strokeStyle="#1F4FFF";eg.lineWidth=2*d;eg.beginPath();eg.moveTo(0,ty);eg.lineTo(W,ty);eg.stroke();eg.setLineDash([]);
+    eg.strokeStyle="#fff";eg.lineWidth=3*d;eg.beginPath();env.forEach((v,i)=>{const x=i/(N-1)*W,y=mid-Math.min(v,1)*H*.45;i?eg.lineTo(x,y):eg.moveTo(x,y)});eg.stroke()}
+  function drawHand(){const W=hc.width,H=hc.height,d=devicePixelRatio;hg.clearRect(0,0,W,H);
+    const s=Math.min(W,H)/300,bx=W*.18,by=H*.58;
+    /* palm + exoskeleton shell */
+    hg.fillStyle="#24395a";hg.beginPath();hg.roundRect(bx-70*s,by-28*s,90*s,56*s,14*s);hg.fill();
+    hg.fillStyle="#1F4FFF";hg.fillRect(bx-60*s,by-34*s,60*s,8*s);
+    /* actuator */
+    hg.strokeStyle="#8fa3c0";hg.lineWidth=5*s;hg.beginPath();hg.moveTo(bx-55*s,by-40*s);hg.lineTo(bx-5*s+flex*12*s,by-40*s);hg.stroke();
+    /* finger: 3 phalanges */
+    const L=[62*s,44*s,34*s];let x=bx+20*s,y=by,a=0;
+    L.forEach((len,k)=>{a+=flex*(k===0?.9:1.15);const nx=x+Math.cos(a)*len,ny=y+Math.sin(a)*len;
+      hg.strokeStyle="#e9eef7";hg.lineWidth=24*s;hg.lineCap="round";hg.beginPath();hg.moveTo(x,y);hg.lineTo(nx,ny);hg.stroke();
+      hg.strokeStyle="#1F4FFF";hg.lineWidth=8*s;hg.beginPath();hg.moveTo(x,y-10*s*Math.cos(a));hg.lineTo(nx,ny-10*s*Math.cos(a));hg.stroke();
+      hg.fillStyle="#3FD6E8";hg.beginPath();hg.arc(x,y,6*s,0,7);hg.fill();x=nx;y=ny});
+    hg.font=`${12*d}px JetBrains Mono`;hg.fillStyle=flex>.05?"#3FD6E8":"#8fa3c0";hg.fillText(`FLEXION ${Math.round(flex*100)}%`,18*d,H-16*d)}
+  tick();
+})();
 
 /* ---------- COPY EMAIL ---------- */
 document.getElementById("copy").onclick=()=>{const ok=()=>{const t=document.getElementById("toast");t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2000)};
